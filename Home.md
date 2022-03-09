@@ -7,3 +7,5 @@ function padLeadingZeros(num, size) {
     return s;
 }
 ```
+
+[react-bootstrap Button Width](https://stackoverflow.com/questions/63327930/resizing-the-button-of-reactbootstrap-in-reactjs)
