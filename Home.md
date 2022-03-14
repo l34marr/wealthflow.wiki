@@ -97,3 +97,4 @@ function Basket({ items, onClick }) {
 
 export default App;
 ```
+[React Router v6 | Public and Protected Routes](https://www.youtube.com/watch?v=rGmJYIUwxdo)
